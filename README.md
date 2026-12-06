@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 30.11.2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,43 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+1. Open autodesk fusion 360, select new , choose 
+part design and click on the create icon.
+2. Before sketching , change the scale from 
+millimeters to meters. 
+3. Now, draw a concentric circle of radius 2.113 m 
+and 2.261 m. 
+4. Now 0.721m horizontally away from the center 
+of the inner circle , draw a vertical line of length 
+1.501m from the circumference of the inner 
+circle. 
+5. Now draw a parallel vertical line of length 1.353 
+m to the 1.501 m line at a distance of 0.123 m , 
+where the newly drawn line connects with the 
+circumference of the outer circle. 
+6. Draw a horizontal line of length 1.366 m from the 
+base of the 1.501 m line. 
+7. Connect a line from the end point of the 1.366 m 
+line to the base end point of the 1.353 m line. 
+8. Now draw a horizontal line at the top left 
+diagonal direction in between the 2 circles. 
+9. Trim all the not required sketches using the trim 
+option from the modify menu bar.
+10. Now click on the finish sketch icon and select 
+the revolve option from the create menu bar and 
+choose the inner vertical plane of the sketch and 
+revolve it. 
+11. Then fillet at the vertical ends using the fillet 
+option from the modify menu.  
+12. Save the 3D model and create a drawing file. 
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
-
+<img width="1012" height="725" alt="Screenshot 2026-11-30 233121" src="https://github.com/user-attachments/assets/75b67c7b-d0d7-47e5-9312-9291cc66284e" />
+<img width="1912" height="976" alt="Screenshot 2026-11-30 232640" src="https://github.com/user-attachments/assets/486a1c0a-7eee-461f-8db6-857034278727" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
